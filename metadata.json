@@ -1,0 +1,6 @@
+{
+  "name": "Servicios J & G 2015 C.A.",
+  "description": "Control de plagas, salud pública e higiene industrial para espacios residenciales, comerciales e industriales en Barquisimeto y Caracas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

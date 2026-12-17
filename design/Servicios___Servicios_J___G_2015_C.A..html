@@ -1,0 +1,408 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios — Servicios J &amp; G 2015 C.A.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9a08cdd84fb199ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'turquesa-corporativo': '#078F91',
+        'turquesa-hover': '#00696B',
+        'turquesa-suave': '#E7F5F5',
+        'verde-lima': '#A2C52F',
+        'verde-lima-suave': '#F4F9E4',
+        'verde-institucional': '#326B58',
+        'verde-institucional-suave': '#ECF3F0',
+        'magenta': '#C20B91',
+        'rojo-coral': '#E64A42',
+        'negro': '#171A19',
+        'blanco': '#FFFFFF',
+        'gris-casi-blanco': '#F7F9F8',
+        'gris-claro': '#E9EFEC',
+        'gris-medio': '#D7DEDA',
+        'gris-oscuro': '#303936',
+        'primary': '#00696B',
+        'on-primary': '#FFFFFF',
+        'secondary': '#326B58',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F7F9F8',
+        'surface-muted': '#E9EFEC',
+        'on-surface': '#171A19',
+        'on-surface-muted': '#303936',
+        'outline': '#D7DEDA',
+        'outline-strong': '#879393',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#326B58',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'button': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.72px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.32px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.28px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.72px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'drawer-toggle': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'drawer-toggle': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- HEADER CORPORATIVO -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-lg">
+      <a href="../inicio/Inicio.html" class="flex items-center shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm" aria-label="Inicio Servicios J &amp; G 2015 C.A.">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK4FxzcdxhLl8ggE9USULR-PTCBoJoQcUNOAe03QpOtBdGw2nWc5Op_e7FpkUH2C3Ou53Lqrnqrr783no3Z-byiWuRAtzGJ-l6R6Lrr5-Ri0gG0uH-hymifV21DYZYGyHVQamDvqhn35Pq_C1FEgyzbaPCDUHFin8K6dUkvW0qTuB4FaNL8_GzUv3x7PdIu8Nj7uJEh4H4LN7Iwarp3t2dzL3ZRHNf2vr_xFhgR3Fyt5Ey7aoGj7UVj6o" alt="Servicios J &amp; G 2015 C.A. — Salud Pública e Higiene Industrial" class="h-14 w-auto object-contain" data-stitch-original-src="be3cf647762f12e2===../../uploads/329641846_150750027783899_81745324079882-7b73e3.jpg">
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-xl" aria-label="Navegación principal">
+        <a href="../inicio/Inicio.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-xs" data-design-text-token="label-lg">Inicio</a>
+        <a href="../servicios/Servicios.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-xs" data-design-text-token="label-lg">Servicios</a>
+        <a href="../nosotros/Nosotros.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-xs" data-design-text-token="label-lg">Nosotros</a>
+        <a href="../cobertura/Cobertura.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-xs" data-design-text-token="label-lg">Cobertura</a>
+        <a href="../contacto/Contacto.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-xs" data-design-text-token="label-lg">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-sm">
+        <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm h-12 px-lg rounded-button bg-primary text-on-primary hover:bg-turquesa-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">SOLICITAR PRESUPUESTO</span>
+        </a>
+
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-button bg-surface text-on-surface border border-outline hover:bg-surface-subtle transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MENÚ MÓVIL -->
+    <div id="mobile-menu" hidden class="lg:hidden bg-surface border-t border-outline px-md py-lg">
+      <nav class="flex flex-col gap-md" aria-label="Navegación móvil">
+        <a href="../inicio/Inicio.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-xs" data-design-text-token="label-lg">Inicio</a>
+        <a href="../servicios/Servicios.html" class="font-label text-label-lg text-primary py-xs" data-design-text-token="label-lg">Servicios</a>
+        <a href="../nosotros/Nosotros.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-xs" data-design-text-token="label-lg">Nosotros</a>
+        <a href="../cobertura/Cobertura.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-xs" data-design-text-token="label-lg">Cobertura</a>
+        <a href="../contacto/Contacto.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-xs" data-design-text-token="label-lg">Contacto</a>
+        <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" class="mt-sm inline-flex items-center justify-center gap-sm h-12 px-lg rounded-button bg-primary text-on-primary hover:bg-turquesa-hover transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">SOLICITAR PRESUPUESTO</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- HERO DE SERVICIOS -->
+    <section class="bg-surface-subtle py-2xl border-b border-outline">
+      <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col gap-md max-w-3xl">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">NUESTROS SERVICIOS</span>
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+          Control profesional de plagas para diferentes espacios.
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted text-pretty">
+          Atención residencial, comercial e industrial en Barquisimeto y Caracas, con respaldo de empresa avalada y registrada por Sanidad.
+        </p>
+      </div>
+    </section>
+
+    <!-- A. CONTROL RESIDENCIAL (Imagen a la derecha) -->
+    <section id="residencial" class="bg-surface py-section border-b border-outline">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-lg">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">01 — SECTOR RESIDENCIAL</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Control de plagas residencial
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+            Servicios orientados a viviendas, apartamentos y espacios domésticos que requieren atención profesional para mantener condiciones adecuadas de higiene y tranquilidad.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg pt-xs">
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Instalaciones atendidas</h3>
+              <ul class="flex flex-col gap-xs text-body-sm text-on-surface-muted">
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Viviendas unifamiliares</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Apartamentos</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Áreas comunes domésticas</span></li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Beneficios generales</h3>
+              <ul class="flex flex-col gap-xs text-body-sm text-on-surface-muted">
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Cuidado de la higiene del hogar</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Tranquilidad para los habitantes</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Atención técnica profesional</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-xs">
+            <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-sm h-12 px-lg rounded-button bg-primary text-on-primary hover:bg-turquesa-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">SOLICITAR PRESUPUESTO</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-card overflow-hidden border border-outline bg-surface-subtle">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTM3ZzgeY9moxczeZu9W4vLL_uZGqg7ErVqXAWWA7mGisRp4Zy34gno4MItmzGf0Z4dtma86OKUQx2RH4_0z279Gbfsx4MXti_tbA6n9a_fiPQARXyDr47B-WfYV62fKvVu9VWF2KCfGuk2CZwZn6pB8ND3hqxXBuEZbuB_WElyzRRjRmmmoknZ0N8hIgv9bnSZ2jR2f5gnVYW6LFrSnnaQG2Ezvrq_01tjbvGULKjx4JcPjsj8kcU_Im1AKo" alt="Atención de control de plagas residencial" class="w-full aspect-video object-cover" data-stitch-original-src="27506e1fe8c35cee===../../images/service_residential.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. CONTROL COMERCIAL (Imagen a la izquierda) -->
+    <section id="comercial" class="bg-surface-subtle py-section border-b border-outline">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="rounded-card overflow-hidden border border-outline bg-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTTnA9Q12Via39dsYu7jqQuX-PndQ_I_LlpcT0HVBidX_jjbHnkRO_rK_xhWYx9rM_SgAp3g2TRlmdInnwbSyVyu_Wxe9N9QU4xes2vBPbxs-pMgHRWMjSOaTAMBW8wJuF4i5xxoec-KEazGnjczg7f4wyna7SkSYnuJtHhHzTTY-0J13LWEv6viL9z2fw_LaUSQkfHqsvde3Vai5e8QNXUYJ5GDgCuSOlwfMjFvcw1YXccF7frjKgaXdLrg" alt="Inspección de control de plagas en establecimiento comercial" class="w-full aspect-video object-cover" data-stitch-original-src="2a019ad3e34b928c===../../images/service_commercial.jpg">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-lg">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">02 — SECTOR COMERCIAL</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Control de plagas comercial
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+            Soluciones dirigidas a establecimientos, locales, oficinas y espacios de atención al público que requieren resguardar sus condiciones sanitarias y operativas.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg pt-xs">
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Instalaciones atendidas</h3>
+              <ul class="flex flex-col gap-xs text-body-sm text-on-surface-muted">
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Locales y comercios</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Oficinas corporativas</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Establecimientos comerciales</span></li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Beneficios generales</h3>
+              <ul class="flex flex-col gap-xs text-body-sm text-on-surface-muted">
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Resguardo de condiciones sanitarias</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Continuidad operativa del negocio</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Empresa avalada por Sanidad</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-xs">
+            <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-sm h-12 px-lg rounded-button bg-primary text-on-primary hover:bg-turquesa-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">SOLICITAR PRESUPUESTO</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. CONTROL INDUSTRIAL (Imagen a la derecha) -->
+    <section id="industrial" class="bg-surface py-section">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-lg">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">03 — SECTOR INDUSTRIAL</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Control de plagas industrial
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+            Servicios enfocados en instalaciones industriales, almacenes y espacios de actividad productiva que demandan orden sanitario e higiene industrial.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg pt-xs">
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Instalaciones atendidas</h3>
+              <ul class="flex flex-col gap-xs text-body-sm text-on-surface-muted">
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Instalaciones industriales</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Almacenes y depósitos</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-turquesa-corporativo" aria-hidden="true">check</span><span>Áreas de actividad productiva</span></li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Beneficios generales</h3>
+              <ul class="flex flex-col gap-xs text-body-sm text-on-surface-muted">
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Protección de instalaciones</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Entorno adecuado para trabajadores</span></li>
+                <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span><span>Enfoque de higiene industrial</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-xs">
+            <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-sm h-12 px-lg rounded-button bg-primary text-on-primary hover:bg-turquesa-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">SOLICITAR PRESUPUESTO</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-card overflow-hidden border border-outline bg-surface-subtle">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4xIYXNRJ-Uk-8ukp0weLwJN2rIAlKBG6sBTdyciklQ61CwbEzjHWtOXP-jptR4NkUrk_McXxtet3hlO085v9-F1KGW5HNiprCVkziejJKnoeR5QcSXbctq_QraFOHlj5yxNNSptVbnDhMDiFtZ6x9-VGXEKtPaMJ0XIIrsGacWh_rOUtljVbxVbg9-wLL0E84Ol7dQg3b6rsC5Q3zMA2go8HCCzASegHlWcGs7VNEij9HApc2vQmcuHAmIw" alt="Atención de control de plagas industrial" class="w-full aspect-video object-cover" data-stitch-original-src="590fa8a6ba77d343===../../images/service_industrial.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="bg-secondary py-section">
+      <div class="max-w-4xl mx-auto px-md md:px-xl text-center flex flex-col items-center gap-lg">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-secondary text-balance">
+          ¿Necesitas información sobre nuestros servicios?
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-secondary max-w-prose text-pretty">
+          Solicita tu presupuesto directamente por WhatsApp y recibe orientación según el tipo de espacio.
+        </p>
+        <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-sm h-12 px-xl rounded-button bg-surface text-primary hover:bg-turquesa-suave transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">SOLICITAR PRESUPUESTO POR WHATSAPP</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-surface border-t border-outline pt-2xl pb-xl">
+    <div class="max-w-7xl mx-auto px-md md:px-xl">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-xl pb-2xl border-b border-outline">
+        <div class="flex flex-col gap-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK4FxzcdxhLl8ggE9USULR-PTCBoJoQcUNOAe03QpOtBdGw2nWc5Op_e7FpkUH2C3Ou53Lqrnqrr783no3Z-byiWuRAtzGJ-l6R6Lrr5-Ri0gG0uH-hymifV21DYZYGyHVQamDvqhn35Pq_C1FEgyzbaPCDUHFin8K6dUkvW0qTuB4FaNL8_GzUv3x7PdIu8Nj7uJEh4H4LN7Iwarp3t2dzL3ZRHNf2vr_xFhgR3Fyt5Ey7aoGj7UVj6o" alt="Servicios J &amp; G 2015 C.A." class="h-14 w-auto object-contain self-start" data-stitch-original-src="be3cf647762f12e2===../../uploads/329641846_150750027783899_81745324079882-7b73e3.jpg">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+            Control de plagas, salud pública e higiene industrial para espacios residenciales, comerciales e industriales. Empresa avalada y registrada por Sanidad.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">NAVEGACIÓN</h3>
+          <ul class="flex flex-col gap-xs">
+            <li><a href="../inicio/Inicio.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Inicio</a></li>
+            <li><a href="../servicios/Servicios.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Servicios</a></li>
+            <li><a href="../nosotros/Nosotros.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Nosotros</a></li>
+            <li><a href="../cobertura/Cobertura.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Cobertura</a></li>
+            <li><a href="../contacto/Contacto.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">SERVICIOS</h3>
+          <ul class="flex flex-col gap-xs">
+            <li><a href="../servicios/Servicios.html#residencial" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Residencial</a></li>
+            <li><a href="../servicios/Servicios.html#comercial" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Comercial</a></li>
+            <li><a href="../servicios/Servicios.html#industrial" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors">Industrial</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">CONTACTO</h3>
+          <ul class="flex flex-col gap-xs">
+            <li><span class="font-body text-body-sm text-on-surface-muted">Barquisimeto</span></li>
+            <li><span class="font-body text-body-sm text-on-surface-muted">Caracas</span></li>
+            <li><a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary hover:text-turquesa-hover font-semibold transition-colors">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/fumigacionesjg2015/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary hover:text-turquesa-hover font-semibold transition-colors">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-lg flex flex-col sm:flex-row items-center justify-between gap-sm">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+          © 2026 Servicios J &amp; G 2015 C.A. Todos los derechos reservados.
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+          Fumigaciones J&amp;G 2015
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP EN MÓVIL -->
+  <a href="https://wa.link/83pr7p" target="_blank" rel="noopener noreferrer" aria-label="Solicitar presupuesto por WhatsApp" class="md:hidden fixed bottom-lg right-lg z-50 inline-flex items-center gap-xs h-12 px-md rounded-full bg-primary text-on-primary shadow-md hover:bg-turquesa-hover transition-colors duration-state-change">
+    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chat</span>
+    <span data-design-text-token="label-lg" class="font-label text-label-lg">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          const isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
